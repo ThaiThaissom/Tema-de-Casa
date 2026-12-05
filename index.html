@@ -1,0 +1,519 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#183247">
+<title>Tema de casa · Português brasileiro</title>
+<style>
+:root{--ink:#183247;--ink2:#314b5d;--paper:#f4f0e7;--card:#fffdf8;--line:#d8d0c3;--accent:#bb5946;--accent-dark:#984432;--ok:#3d6348;--okbg:#e7efe7;--no:#7e4c27;--nobg:#f6eadc;--soft:#66737b;--shadow:0 18px 55px rgba(24,50,71,.10)}
+*{box-sizing:border-box}html{background:var(--paper)}body{margin:0;min-height:100dvh;background:var(--paper);color:var(--ink);font:16px/1.55 Inter,system-ui,-apple-system,"Segoe UI",sans-serif}button,input,textarea{font:inherit}button{cursor:pointer}button:disabled{cursor:not-allowed;opacity:.45}.top{position:sticky;top:0;z-index:10;background:rgba(244,240,231,.96);border-bottom:1px solid var(--line);backdrop-filter:blur(10px)}.topin,.shell{width:min(820px,calc(100% - 28px));margin:auto}.topin{padding:10px 0}.toprow{display:flex;align-items:center;justify-content:space-between;gap:12px}.brand{display:flex;align-items:center;gap:9px;font-weight:850;font-size:.88rem}.logo{width:32px;height:32px;border:1px solid var(--ink);border-radius:9px;display:grid;place-items:center;background:var(--card);font-weight:900}.progressText{font-size:.78rem;color:var(--soft);text-align:right}.bar{height:6px;margin-top:8px;background:#dfd9cf;border-radius:20px;overflow:hidden}.bar span{display:block;width:0;height:100%;background:var(--ink);transition:width .25s ease}.connection{min-height:16px;margin-top:4px;font-size:.7rem;color:var(--no);text-align:right}.shell{min-height:calc(100dvh - 78px);display:grid;align-items:center;padding:24px 0 42px}.card{width:100%;background:var(--card);border:1px solid var(--line);border-radius:26px;padding:clamp(22px,5vw,42px);box-shadow:var(--shadow)}.eyebrow{margin:0 0 8px;color:var(--accent);font-size:.76rem;text-transform:uppercase;letter-spacing:.11em;font-weight:900}h1,p{margin-top:0}h1{font:700 clamp(2rem,7vw,3.55rem)/1.02 Georgia,serif;letter-spacing:-.035em;margin-bottom:14px}.question-title{font-size:clamp(1.55rem,5vw,2.4rem);line-height:1.13;letter-spacing:-.02em;margin-bottom:24px}.lede{color:var(--soft);font-size:1.02rem;max-width:680px}.method{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:26px 0}.method div{border-top:2px solid var(--ink);padding-top:10px}.method b,.method span{display:block}.method b{font-size:.9rem}.method span{margin-top:4px;color:var(--soft);font-size:.8rem}.field{display:block;margin-top:18px}.field>span{display:block;margin-bottom:6px;color:var(--soft);font-size:.8rem;font-weight:800}input,textarea{width:100%;border:1px solid var(--line);border-radius:13px;background:#fff;color:var(--ink);padding:13px 14px;outline:none}input:focus,textarea:focus{border-color:var(--ink);box-shadow:0 0 0 3px rgba(24,50,71,.08)}textarea{resize:vertical;min-height:160px}.micro{margin:8px 0 0;color:var(--soft);font-size:.78rem}.question-meta{display:flex;justify-content:space-between;gap:12px;margin-bottom:20px;color:var(--soft);font-size:.73rem;font-weight:850;text-transform:uppercase;letter-spacing:.07em}.options{display:grid;gap:10px}.option{display:flex;align-items:flex-start;gap:11px;width:100%;padding:12px 13px;border:1px solid var(--line);border-radius:14px;background:#fff;color:var(--ink);text-align:left;transition:border-color .15s,background .15s,transform .15s}.option:hover{border-color:#9aa8b0}.option:active{transform:scale(.995)}.option.selected{border-color:var(--ink);background:#eef1f1}.choice{flex:0 0 28px;height:28px;border:1px solid currentColor;border-radius:50%;display:grid;place-items:center;font-size:.78rem;font-weight:900}.wide{width:100%;margin-top:14px}.primary,.secondary{border-radius:999px;padding:10px 16px;font-weight:800;border:1px solid transparent}.primary{background:var(--ink);color:#fff}.primary:hover{background:#102839}.secondary{background:transparent;color:var(--ink);border-color:var(--line)}.nav{display:grid;grid-template-columns:1fr 1fr;gap:10px;align-items:center;margin-top:22px}.nav>*:last-child{justify-self:end}.nav.single{grid-template-columns:1fr}.nav.single>*{justify-self:stretch}.feedback-slot:empty{display:none}.feedback{margin-top:14px;border-radius:14px;padding:12px 14px;font-size:.91rem}.feedback.ok{background:var(--okbg);color:#31513a}.feedback.no{background:var(--nobg);color:#6b431f}.correct-answer{margin-top:7px}.guide{margin:-8px 0 14px;color:var(--soft);font-size:.92rem}.production-count{display:flex;justify-content:space-between;gap:12px;margin-top:6px;color:var(--soft);font-size:.76rem}.submitted{border:1px solid var(--line);border-radius:14px;background:#f8f6f0;padding:13px 14px;margin-bottom:12px}.submitted p{margin:4px 0 0}.submitted-label{display:block;color:var(--soft);font-size:.72rem;text-transform:uppercase;letter-spacing:.08em;font-weight:850}.summary-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:24px 0}.summary-grid div{border:1px solid var(--line);border-radius:16px;padding:14px}.summary-grid strong,.summary-grid span{display:block}.summary-grid strong{font:700 1.75rem/1 Georgia,serif}.summary-grid span{margin-top:5px;color:var(--soft);font-size:.78rem}.report{margin-top:20px;border:1px solid var(--ink);border-radius:18px;overflow:hidden}.report-head{padding:13px 15px;border-bottom:1px solid var(--line)}.report-head b,.report-head span{display:block}.report-head span{font-size:.78rem;color:var(--soft)}.report pre{margin:0;max-height:420px;overflow:auto;white-space:pre-wrap;overflow-wrap:anywhere;padding:15px;background:#f5f2eb;font:12.5px/1.55 ui-monospace,SFMono-Regular,Menlo,monospace}.report-actions{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:12px}.text-btn{display:block;margin:20px auto 0;border:0;background:transparent;color:var(--soft);text-decoration:underline;text-underline-offset:3px}.spinner{width:32px;height:32px;border:3px solid var(--line);border-top-color:var(--ink);border-radius:50%;animation:spin .8s linear infinite;margin-bottom:18px}@keyframes spin{to{transform:rotate(360deg)}}.loading p{color:var(--soft)}
+@media(max-width:650px){.topin,.shell{width:min(100% - 18px,820px)}.shell{padding:14px 0 28px;align-items:start}.card{border-radius:20px;padding:22px 18px}.brand span:last-child{display:none}.progressText{font-size:.72rem}.method{grid-template-columns:1fr}.method div{padding-top:8px}.question-title{margin-bottom:20px}.summary-grid{grid-template-columns:1fr}.nav{grid-template-columns:1fr 1fr}.report-actions{grid-template-columns:1fr}.question-meta{font-size:.68rem}}
+</style>
+</head>
+<body>
+<header class="top"><div class="topin"><div class="toprow"><div class="brand"><div class="logo">TC</div><span>Tema de casa · Português brasileiro</span></div><div class="progressText" id="progressText">Carregando…</div></div><div class="bar"><span id="progressBar"></span></div><div class="connection" id="connectionNote"></div></div></header>
+<main class="shell"><div id="stage" aria-live="polite"></div></main>
+<noscript>Este tema de casa precisa de JavaScript ativado.</noscript>
+<script type="module">
+function normalizeAnswer(value='') {
+  return String(value)
+    .normalize('NFD').replace(/[\u0300-\u036f]/g,'')
+    .toLowerCase()
+    .replace(/[“”‘’'".,!?;:()[\]{}]/g,' ')
+    .replace(/\s+/g,' ')
+    .trim();
+}
+
+function parseItemRow(row) {
+  const type = normalizeAnswer(row.tipo).replace(/ /g,'_') || 'multipla_escolha';
+  const options = ['alternativa_a','alternativa_b','alternativa_c','alternativa_d']
+    .map(k => String(row[k] ?? '').trim()).filter(Boolean);
+  const answerKey = normalizeAnswer(row.resposta_correta);
+  const byLetter = {a:0,b:1,c:2,d:3};
+  let correctAnswer = String(row.resposta_correta ?? '').trim();
+  if (Object.hasOwn(byLetter, answerKey) && options[byLetter[answerKey]] != null) {
+    correctAnswer = options[byLetter[answerKey]];
+  }
+  const acceptedRaw = String(row.respostas_aceitas ?? '').trim();
+  const accepted = acceptedRaw ? acceptedRaw.split('|').map(normalizeAnswer).filter(Boolean) : [];
+  if (type === 'recordacao' && correctAnswer && !accepted.includes(normalizeAnswer(correctAnswer))) {
+    accepted.unshift(normalizeAnswer(correctAnswer));
+  }
+  return {
+    id: String(row.id ?? '').trim(),
+    order: Number(row.ordem) || 0,
+    block: String(row.bloco ?? '').trim() || 'Atividade',
+    type,
+    prompt: String(row.pergunta ?? '').trim(),
+    options,
+    correctAnswer,
+    acceptedAnswers: [...new Set(accepted)],
+    explanation: String(row.explicacao ?? '').trim(),
+    minWords: Math.max(0, Number(row.min_palavras) || 0),
+    productionGuide: String(row.orientacao_producao ?? '').trim()
+  };
+}
+
+function shuffleWith(items, randomFn=Math.random) {
+  const out=[...items];
+  for(let i=out.length-1;i>0;i--){
+    const j=Math.floor(randomFn()*(i+1));
+    [out[i],out[j]]=[out[j],out[i]];
+  }
+  return out;
+}
+
+function validateProduction(text, minWords=12) {
+  const raw=String(text ?? '').trim();
+  const tokens=(raw.match(/[\p{L}]+(?:[-’'][\p{L}]+)*/gu)||[]);
+  if(tokens.length < minWords){
+    return {ok:false, reason:`Escreva pelo menos ${minWords} palavras completas.`, wordCount:tokens.length};
+  }
+  const normalized=tokens.map(normalizeAnswer).filter(Boolean);
+  const unique=new Set(normalized);
+  if(unique.size/normalized.length < 0.45){
+    return {ok:false, reason:'O texto está muito repetitivo. Desenvolva a resposta com palavras e frases diferentes.', wordCount:tokens.length};
+  }
+  const vowelTokens=normalized.filter(t=>/[aeiouy]/.test(t)).length;
+  if(vowelTokens/normalized.length < 0.6){
+    return {ok:false, reason:'O texto não parece conter palavras suficientes. Revise antes de continuar.', wordCount:tokens.length};
+  }
+  if(normalized.some(t=>/(.)\1{4,}/.test(t) || t.length>28)){
+    return {ok:false, reason:'Há sequências que parecem não formar palavras. Revise o texto antes de continuar.', wordCount:tokens.length};
+  }
+  return {ok:true, reason:'Produção registrada para revisão do professor.', wordCount:tokens.length};
+}
+
+function isRecallCorrect(item, response) {
+  const n=normalizeAnswer(response);
+  return Boolean(n && item.acceptedAnswers.includes(n));
+}
+
+function yesNo(v){ return v ? 'sim' : 'não'; }
+
+function buildReport({title,items,state,generatedAt}) {
+  const lines=[];
+  const name=String(state.name||'').trim() || '(nome não informado)';
+  const records=state.records||{};
+  const productions=state.productions||{};
+  const objective=items.filter(i=>i.type!=='producao');
+  const prod=items.filter(i=>i.type==='producao');
+  const firstCorrect=objective.filter(i=>records[i.id]?.firstCorrect===true).length;
+  const recovered=objective.filter(i=>records[i.id]?.recovered===true).length;
+  const withErrors=objective.filter(i=>(records[i.id]?.wrongResponses||[]).length>0).length;
+  lines.push(
+    `TEMA DE CASA · ${String(title||'Atividade').toUpperCase()}`,
+    `Aluno(a): ${name}`,
+    `Gerado em: ${generatedAt}`,
+    '',
+    'RESUMO',
+    `- Acertos na primeira tentativa: ${firstCorrect}/${objective.length}`,
+    `- Questões com erro em algum momento: ${withErrors}`,
+    `- Questões recuperadas na revisão: ${recovered}`,
+    `- Produções registradas: ${prod.filter(i=>String(productions[i.id]?.text||'').trim()).length}/${prod.length}`,
+    '',
+    'PROCESSO DAS QUESTÕES'
+  );
+  objective.forEach((item,index)=>{
+    const r=records[item.id]||{};
+    lines.push('',`${index+1}. ${item.prompt}`);
+    lines.push(`   Primeira resposta: ${r.firstResponse || '(não respondida)'}`);
+    lines.push(`   Acertou de primeira: ${yesNo(r.firstCorrect===true)}`);
+    if(item.correctAnswer) lines.push(`   Resposta correta: ${item.correctAnswer}`);
+    const errors=r.wrongResponses||[];
+    lines.push(`   Erros registrados: ${errors.length ? errors.join(' | ') : 'nenhum'}`);
+    const reviews=r.reviewResponses||[];
+    lines.push(`   Respostas na revisão: ${reviews.length ? reviews.join(' | ') : 'nenhuma'}`);
+    lines.push(`   Recuperou na revisão: ${r.firstCorrect===true ? 'não se aplica' : yesNo(r.recovered===true)}`);
+  });
+  lines.push('','PRODUÇÕES TEXTUAIS');
+  prod.forEach((item,index)=>{
+    const p=productions[item.id]||{};
+    lines.push('',`${index+1}. ${item.prompt}`,String(p.text||'').trim() || '(em branco)');
+    lines.push(`   Verificação mecânica concluída: ${yesNo(p.valid===true)}`);
+    lines.push('   Observação: a correção linguística desta produção precisa ser feita pelo professor.');
+  });
+  lines.push('','Fim do relatório.');
+  return lines.join('\n');
+}
+
+const SHEET_ID = '1_fGGDHo8hWSimqgzjUclO-XCXiwM9OAULl83c1GSkpU';
+const DATA_CACHE_KEY = 'tema-casa:data-cache:v1';
+const stage = document.getElementById('stage');
+const progressText = document.getElementById('progressText');
+const progressBar = document.getElementById('progressBar');
+const connectionNote = document.getElementById('connectionNote');
+
+let config = {};
+let items = [];
+let state = null;
+let storageKey = '';
+let drafts = new Map();
+let offline = false;
+
+init();
+
+async function init() {
+  renderLoading();
+  try {
+    const raw = window.__TEMA_CASA_TEST_DATA__ || await loadRemoteData();
+    if (!window.__TEMA_CASA_TEST_DATA__) localStorage.setItem(DATA_CACHE_KEY, JSON.stringify(raw));
+    boot(raw, false);
+  } catch (error) {
+    const cached = safeJSON(localStorage.getItem(DATA_CACHE_KEY));
+    if (cached) boot(cached, true);
+    else renderLoadError(error);
+  }
+}
+
+function boot(raw, isOffline) {
+  offline = isOffline;
+  config = rowsToConfig(raw.config || []);
+  items = (raw.items || []).map(parseItemRow).filter(i => i.id && i.prompt).sort((a,b)=>a.order-b.order);
+  if (!items.length) throw new Error('A planilha não contém atividades válidas.');
+  const lesson = config.lesson_id || 'atividade';
+  const version = config.versao || '1';
+  storageKey = `tema-casa:${lesson}:v${version}`;
+  state = loadState();
+  document.title = `Tema de casa · ${config.titulo || 'Português brasileiro'}`;
+  connectionNote.textContent = offline ? 'Modo offline · última versão carregada' : '';
+  render();
+}
+
+function defaultState() {
+  return {
+    started:false,
+    name:'',
+    phase:'main',
+    index:0,
+    reviewCycle:1,
+    reviewIndex:0,
+    reviewQueue:[],
+    records:{},
+    productions:{},
+    productionDrafts:{},
+    optionOrders:{}
+  };
+}
+
+function loadState() {
+  const saved = safeJSON(localStorage.getItem(storageKey));
+  return saved && typeof saved === 'object' ? {...defaultState(), ...saved} : defaultState();
+}
+
+function saveState() {
+  localStorage.setItem(storageKey, JSON.stringify(state));
+}
+
+function safeJSON(value) {
+  try { return value ? JSON.parse(value) : null; } catch { return null; }
+}
+
+function rowsToConfig(rows) {
+  return Object.fromEntries(rows.map(r => [String(r.chave ?? '').trim(), String(r.valor ?? '').trim()]).filter(([k])=>k));
+}
+
+async function loadRemoteData() {
+  const [configRows, itemRows] = await Promise.all([loadGviz('Config'), loadGviz('Itens')]);
+  return {config:configRows, items:itemRows};
+}
+
+function loadGviz(sheetName) {
+  return new Promise((resolve,reject)=>{
+    const callback = `__temaCasa_${Date.now()}_${Math.random().toString(36).slice(2)}`;
+    const script = document.createElement('script');
+    const cleanup = () => { delete window[callback]; script.remove(); clearTimeout(timer); };
+    window[callback] = payload => {
+      try {
+        if (!payload || payload.status === 'error') throw new Error('O Google Planilhas não retornou os dados esperados.');
+        const table = payload.table;
+        let headers = table.cols.map((c,i)=>String(c.label || '').trim());
+        let dataRows = table.rows;
+        const known = new Set(['chave','valor','id','ordem','bloco','tipo','pergunta']);
+        if (!headers.some(h=>known.has(h))) {
+          const first = table.rows[0]?.c?.map(c=>String(c?.v ?? '').trim()) || [];
+          if (first.some(h=>known.has(h))) { headers=first; dataRows=table.rows.slice(1); }
+          else headers=table.cols.map((c,i)=>String(c.id || `col_${i}`).trim());
+        }
+        const rows = dataRows.map(r => Object.fromEntries(headers.map((h,i)=>[h, r.c?.[i]?.v ?? ''])));
+        cleanup(); resolve(rows);
+      } catch (e) { cleanup(); reject(e); }
+    };
+    const tqx = encodeURIComponent(`out:json;responseHandler:${callback}`);
+    script.src = `https://docs.google.com/spreadsheets/d/${SHEET_ID}/gviz/tq?sheet=${encodeURIComponent(sheetName)}&headers=1&tqx=${tqx}&_=${Date.now()}`;
+    script.onerror = () => { cleanup(); reject(new Error('Não foi possível acessar a planilha pública.')); };
+    const timer = setTimeout(()=>{ cleanup(); reject(new Error('A planilha demorou demais para responder.')); }, 12000);
+    document.head.appendChild(script);
+  });
+}
+
+function render() {
+  updateTopProgress();
+  if (!state.started) return renderIntro();
+  if (state.phase === 'main') return renderMain();
+  if (state.phase === 'review') return renderReview();
+  return renderFinal();
+}
+
+function renderLoading() {
+  progressText.textContent = 'Carregando atividade…';
+  progressBar.style.width = '0%';
+  stage.innerHTML = `<section class="card loading"><div class="spinner" aria-hidden="true"></div><h1>Preparando o tema de casa</h1><p>Buscando a atividade mais recente.</p></section>`;
+}
+
+function renderLoadError(error) {
+  progressText.textContent = 'Não foi possível carregar';
+  progressBar.style.width = '0%';
+  stage.innerHTML = `<section class="card"><p class="eyebrow">Problema de conexão</p><h1>Não consegui abrir a atividade</h1><p>${esc(error?.message || 'Tente novamente.')}</p><div class="nav single"><button class="primary" id="reloadBtn">Tentar novamente</button></div></section>`;
+  document.getElementById('reloadBtn').onclick = () => location.reload();
+}
+
+function renderIntro() {
+  const objective = items.filter(i=>i.type!=='producao').length;
+  const productions = items.length-objective;
+  const startedBefore = completedMainCount() > 0;
+  stage.innerHTML = `<section class="card intro">
+    <p class="eyebrow">Tema de casa · Português brasileiro</p>
+    <h1>${esc(config.titulo || 'Atividade')}</h1>
+    <p class="lede">${esc(config.descricao || config.subtitulo || 'Responda, confira o feedback e revise o que errar.')}</p>
+    <div class="method">
+      <div><b>Uma atividade por vez</b><span>Sem rolagem longa nem respostas escondidas.</span></div>
+      <div><b>Evocação + aplicação</b><span>${objective} questões e ${productions} produções.</span></div>
+      <div><b>Revisão inteligente</b><span>O que você errar volta depois, não imediatamente.</span></div>
+    </div>
+    <label class="field"><span>Seu nome</span><input id="studentName" autocomplete="name" placeholder="Digite seu nome" value="${escAttr(state.name)}"></label>
+    <p class="micro">O progresso fica salvo neste navegador.</p>
+    <div class="nav single"><button class="primary" id="startBtn" ${state.name.trim().length<2?'disabled':''}>${startedBefore?'Continuar atividade':'Começar'}</button></div>
+  </section>`;
+  const input = document.getElementById('studentName');
+  const start = document.getElementById('startBtn');
+  input.oninput = () => { state.name=input.value; saveState(); start.disabled=state.name.trim().length<2; };
+  start.onclick = () => { state.started=true; saveState(); render(); };
+}
+
+function renderMain() {
+  if (state.index >= items.length) return finishMain();
+  const item = items[state.index];
+  const completed = isMainCompleted(item);
+  renderItemShell(item, {
+    phaseLabel:`Etapa ${state.index+1} de ${items.length}`,
+    review:false,
+    completed,
+    previous: state.index>0,
+    onPrevious:()=>{state.index--;saveState();render();},
+    onNext:()=>{
+      if(state.index<items.length-1){state.index++;saveState();render();}
+      else finishMain();
+    }
+  });
+}
+
+function finishMain() {
+  const wrong = items.filter(i=>i.type!=='producao' && state.records[i.id]?.firstCorrect===false).map(i=>i.id);
+  if (wrong.length) {
+    state.phase='review'; state.reviewCycle=1; state.reviewIndex=0; state.reviewQueue=wrong; saveState(); render();
+  } else {
+    state.phase='final'; saveState(); render();
+  }
+}
+
+function renderReview() {
+  if (!state.reviewQueue.length) return finishReviewCycle();
+  if (state.reviewIndex >= state.reviewQueue.length) return finishReviewCycle();
+  const id = state.reviewQueue[state.reviewIndex];
+  const item = items.find(i=>i.id===id);
+  if (!item) return finishReviewCycle();
+  const record=state.records[item.id]||{};
+  const completed=(record.reviewHistory||[]).some(h=>h.cycle===state.reviewCycle);
+  renderItemShell(item, {
+    phaseLabel:`Revisão · rodada ${state.reviewCycle} · ${state.reviewIndex+1} de ${state.reviewQueue.length}`,
+    review:true,
+    completed,
+    previous: state.reviewIndex>0,
+    onPrevious:()=>{state.reviewIndex--;saveState();render();},
+    onNext:()=>{
+      if(state.reviewIndex<state.reviewQueue.length-1){state.reviewIndex++;saveState();render();}
+      else finishReviewCycle();
+    }
+  });
+}
+
+function finishReviewCycle() {
+  const pending = items.filter(i=>i.type!=='producao' && state.records[i.id]?.firstCorrect===false && !state.records[i.id]?.recovered).map(i=>i.id);
+  if (!pending.length) { state.phase='final'; state.reviewQueue=[]; saveState(); return render(); }
+  state.reviewCycle += 1; state.reviewIndex=0; state.reviewQueue=pending; saveState(); render();
+}
+
+function renderItemShell(item, ctx) {
+  const typeName = item.type==='multipla_escolha' ? 'Múltipla escolha' : item.type==='recordacao' ? 'Sem alternativas' : 'Produção';
+  const response = ctx.completed ? completedContent(item,ctx.review) : activeContent(item,ctx.review);
+  stage.innerHTML = `<section class="card question-card">
+    <div class="question-meta"><span>${esc(item.block)}</span><span>${esc(typeName)}</span></div>
+    <p class="eyebrow">${esc(ctx.phaseLabel)}</p>
+    <h1 class="question-title">${esc(item.prompt)}</h1>
+    ${response}
+    <div class="nav">
+      ${ctx.previous?'<button class="secondary" id="prevBtn">← Anterior</button>':'<span></span>'}
+      ${ctx.completed?'<button class="primary" id="nextBtn">'+(isLastContext(ctx)?'Concluir':'Próxima →')+'</button>':''}
+    </div>
+  </section>`;
+  if(ctx.previous) document.getElementById('prevBtn').onclick=ctx.onPrevious;
+  if(ctx.completed) document.getElementById('nextBtn').onclick=ctx.onNext;
+  else bindActive(item,ctx.review);
+}
+
+function isLastContext(ctx){
+  return !ctx.review && state.index===items.length-1;
+}
+
+function activeContent(item, review) {
+  if(item.type==='multipla_escolha') {
+    const key=`${review?'review:'+state.reviewCycle:'main'}:${item.id}`;
+    const order=getOptionOrder(item,key);
+    return `<div class="options" id="options">${order.map((o,i)=>`<button class="option" data-value="${escAttr(o)}"><span class="choice">${String.fromCharCode(65+i)}</span><span>${esc(o)}</span></button>`).join('')}</div><div class="feedback-slot" id="feedbackSlot" aria-live="polite"></div><button class="primary wide" id="markBtn" disabled>Marcar resposta</button>`;
+  }
+  if(item.type==='recordacao') {
+    return `<label class="field answer-field"><span>Sua resposta</span><input id="recallInput" autocomplete="off" placeholder="Responda sem consultar as alternativas"></label><div class="feedback-slot" id="feedbackSlot" aria-live="polite"></div><button class="primary wide" id="markBtn" disabled>Marcar resposta</button>`;
+  }
+  const draft=state.productionDrafts[item.id] ?? state.productions[item.id]?.text ?? '';
+  return `<p class="guide">${esc(item.productionGuide || item.explanation || '')}</p><label class="field"><span>Sua produção</span><textarea id="productionInput" rows="8" placeholder="Escreva aqui…">${esc(draft)}</textarea></label><div class="production-count"><span id="wordCount">${countWords(draft)} palavras</span><span>mínimo: ${item.minWords||12}</span></div><div class="feedback-slot" id="feedbackSlot" aria-live="polite"></div><button class="primary wide" id="markBtn">Registrar produção</button>`;
+}
+
+function bindActive(item, review) {
+  const mark=document.getElementById('markBtn');
+  const slot=document.getElementById('feedbackSlot');
+  if(item.type==='multipla_escolha') {
+    let selected='';
+    document.querySelectorAll('.option').forEach(btn=>btn.onclick=()=>{
+      selected=btn.dataset.value;
+      document.querySelectorAll('.option').forEach(b=>b.classList.toggle('selected',b===btn));
+      mark.disabled=false;
+    });
+    mark.onclick=()=>recordObjective(item,selected,review);
+    return;
+  }
+  if(item.type==='recordacao') {
+    const input=document.getElementById('recallInput');
+    input.oninput=()=>{mark.disabled=!input.value.trim();};
+    mark.onclick=()=>recordObjective(item,input.value.trim(),review);
+    input.focus();
+    return;
+  }
+  const area=document.getElementById('productionInput');
+  const count=document.getElementById('wordCount');
+  area.oninput=()=>{
+    state.productionDrafts[item.id]=area.value; saveState(); count.textContent=`${countWords(area.value)} palavras`; slot.innerHTML='';
+  };
+  mark.onclick=()=>{
+    const result=validateProduction(area.value,item.minWords||12);
+    if(!result.ok){slot.innerHTML=`<div class="feedback no"><b>Ainda não.</b> ${esc(result.reason)}</div>`;return;}
+    state.productions[item.id]={text:area.value.trim(),valid:true,wordCount:result.wordCount};
+    delete state.productionDrafts[item.id]; saveState(); render();
+  };
+}
+
+function recordObjective(item,response,review) {
+  const correct = item.type==='recordacao' ? isRecallCorrect(item,response) : response===item.correctAnswer;
+  const rec=state.records[item.id] || {firstResponse:'',firstCorrect:null,wrongResponses:[],reviewResponses:[],reviewHistory:[],recovered:false};
+  if(!review) {
+    rec.firstResponse=response;
+    rec.firstCorrect=correct;
+    if(!correct) rec.wrongResponses=[...(rec.wrongResponses||[]),response];
+  } else {
+    rec.reviewResponses=[...(rec.reviewResponses||[]),response];
+    rec.reviewHistory=[...(rec.reviewHistory||[]),{cycle:state.reviewCycle,response,correct}];
+    if(correct) rec.recovered=true;
+    else rec.wrongResponses=[...(rec.wrongResponses||[]),response];
+  }
+  state.records[item.id]=rec; saveState(); render();
+}
+
+function completedContent(item, review) {
+  if(item.type==='producao') {
+    const p=state.productions[item.id]||{};
+    return `<div class="submitted"><p>${nl2br(esc(p.text||''))}</p></div><div class="feedback ok"><b>Produção registrada.</b> A atividade verificou apenas extensão e variedade mínima; a correção linguística será feita pelo professor.</div>`;
+  }
+  const rec=state.records[item.id]||{};
+  let response,correct;
+  if(review) {
+    const h=(rec.reviewHistory||[]).find(x=>x.cycle===state.reviewCycle);
+    response=h?.response || '';
+    correct=h?.correct===true;
+  } else {
+    response=rec.firstResponse || '';
+    correct=rec.firstCorrect===true;
+  }
+  return `<div class="submitted"><span class="submitted-label">Sua resposta</span><p>${esc(response||'(em branco)')}</p></div>
+    <div class="feedback ${correct?'ok':'no'}"><b>${correct?'Correto.':'Não foi dessa vez.'}</b> ${esc(item.explanation || '')}${!correct?`<div class="correct-answer">Resposta correta: <strong>${esc(item.correctAnswer)}</strong></div>`:''}</div>
+    ${review && !correct?'<p class="micro">Esta questão voltará em outra rodada da revisão.</p>':''}`;
+}
+
+function isMainCompleted(item) {
+  return item.type==='producao' ? state.productions[item.id]?.valid===true : state.records[item.id]?.firstCorrect!==undefined && state.records[item.id]?.firstCorrect!==null;
+}
+
+function getOptionOrder(item,key) {
+  if(!state.optionOrders[key]) { state.optionOrders[key]=shuffleWith(item.options); saveState(); }
+  return state.optionOrders[key];
+}
+
+function completedMainCount() { return items.filter(isMainCompleted).length; }
+
+function updateTopProgress() {
+  if(!state || !items.length) return;
+  if(!state.started) {
+    const done=completedMainCount();
+    progressText.textContent=done?`${done} de ${items.length} etapas concluídas`:'Pronto para começar';
+    progressBar.style.width=`${Math.round(done/items.length*100)}%`; return;
+  }
+  if(state.phase==='main') {
+    const done=completedMainCount(); progressText.textContent=`${done} de ${items.length} etapas concluídas`; progressBar.style.width=`${Math.round(done/items.length*100)}%`; return;
+  }
+  if(state.phase==='review') {
+    const total=items.filter(i=>i.type!=='producao' && state.records[i.id]?.firstCorrect===false).length;
+    const recovered=items.filter(i=>state.records[i.id]?.recovered).length;
+    progressText.textContent=`Revisão · ${recovered} de ${total} erros recuperados`; progressBar.style.width=`${total?Math.round(recovered/total*100):100}%`; return;
+  }
+  progressText.textContent='Atividade concluída'; progressBar.style.width='100%';
+}
+
+function renderFinal() {
+  const objective=items.filter(i=>i.type!=='producao');
+  const first=objective.filter(i=>state.records[i.id]?.firstCorrect).length;
+  const recovered=objective.filter(i=>state.records[i.id]?.recovered).length;
+  const productions=items.filter(i=>i.type==='producao').length;
+  const report=buildReport({title:config.titulo||'Atividade',items,state,generatedAt:new Date().toLocaleString('pt-BR')});
+  stage.innerHTML=`<section class="card final-card">
+    <p class="eyebrow">Concluído</p><h1>Atividade finalizada</h1><p class="lede">O relatório abaixo registra o processo, não apenas a resposta final.</p>
+    <div class="summary-grid"><div><strong>${first}/${objective.length}</strong><span>acertos de primeira</span></div><div><strong>${recovered}</strong><span>erros recuperados</span></div><div><strong>${productions}</strong><span>produções registradas</span></div></div>
+    <div class="report"><div class="report-head"><div><b>Relatório para enviar</b><span>Inclui primeira tentativa, erros e revisão.</span></div></div><pre id="reportText">${esc(report)}</pre></div>
+    <div class="report-actions"><button class="primary" id="copyBtn">Copiar relatório</button><button class="secondary" id="shareBtn">Compartilhar</button></div>
+    <button class="text-btn" id="restartBtn">Recomeçar esta atividade</button>
+  </section>`;
+  document.getElementById('copyBtn').onclick=()=>copyText(report,'copyBtn','Copiado');
+  document.getElementById('shareBtn').onclick=async()=>{
+    if(navigator.share){try{await navigator.share({title:`Tema de casa · ${config.titulo||'Atividade'}`,text:report});}catch{}}
+    else copyText(report,'shareBtn','Copiado para compartilhar');
+  };
+  document.getElementById('restartBtn').onclick=()=>{
+    if(confirm('Apagar todas as respostas desta atividade e recomeçar?')){localStorage.removeItem(storageKey);state=defaultState();render();}
+  };
+}
+
+async function copyText(text,buttonId,label) {
+  try {
+    if(navigator.clipboard?.writeText) await navigator.clipboard.writeText(text);
+    else { const t=document.createElement('textarea');t.value=text;document.body.appendChild(t);t.select();document.execCommand('copy');t.remove(); }
+    const b=document.getElementById(buttonId); const old=b.textContent; b.textContent=label; setTimeout(()=>b.textContent=old,1400);
+  } catch {}
+}
+
+function countWords(text){return (String(text||'').match(/[\p{L}]+(?:[-’'][\p{L}]+)*/gu)||[]).length;}
+function esc(s){return String(s??'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;').replace(/'/g,'&#039;');}
+function escAttr(s){return esc(s).replace(/`/g,'&#096;');}
+function nl2br(s){return s.replace(/\n/g,'<br>');}
+
+</script>
+</body>
+</html>
